@@ -1,0 +1,122 @@
+#calculator-widget-root {
+  width: 100%;
+}
+
+.calculator-widget{
+  width: 768px;
+  max-width: 100%;
+  flex-wrap: wrap;
+  padding: 1rem;
+  color: #111111;
+}
+
+.calculator-widget__right{
+  transition: background-image .5s;
+  background-image: url('https://faers.tech/wp-content/uploads/2025/04/65XdhR9VidkWjj-6v_08d.jpg');
+  background-position: center top;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 2rem;
+  border-radius: 1rem;
+  flex: 1 1 367px;
+  position: relative;
+  color: white;
+}
+
+.calculator-widget__right.alt {
+  background-image: url('https://faers.tech/wp-content/uploads/2025/05/textured-glass.webp');
+  background-position: center top;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.calculator-widget__right__content {
+  position: relative;
+  z-index: 2;
+}
+
+.calculator-widget__right__overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,.7);
+  z-index: 1;
+  left: 0;
+  top: 0;
+  border-radius: inherit;
+}
+
+.calculator-widget__right__content .title{
+  width: max(50%, 120px);
+}
+
+.calculator-widget__right__content .value{
+  font-size: 1.1rem;
+}
+
+.calculator-widget__right .period-select{
+  background: rgba(0, 0, 0, 0.005);
+  color: inherit;
+  font-size: inherit;
+  position: absolute;
+  right: .5rem;
+  top: .5rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 0;
+  border-bottom: solid #0AD810 1px;
+  width: max-content;
+  z-index: 10;
+}
+
+.calculator-widget__right .period-select option{
+  color: black;
+}
+
+.calculator-widget-output {
+  width: 75%;
+}
+
+.calculator-widget > *{
+  flex-grow: 1;
+}
+
+.calculator-widget .note {
+  color: rgba(255,255,255, 0.75);
+  font-size: 13px;
+  line-height: 1.2;
+  max-width: 75%;
+}
+
+.calculator-widget select, .calculator-widget input{
+  border: solid rgb(191, 196, 192) 1px;
+  border-radius: .5rem !important;
+  padding: .5rem;
+  height: 40px;
+  outline: none;
+  background: rgba(0, 0, 0, 0.005);
+  color: fieldtext;
+}
+
+.calculator-widget label{
+  font-weight: bold;
+  margin-bottom: .5rem;
+}
+
+.number-scroller {
+  transition: color .5s;
+}
+
+.number-scroller.active {
+  color: #0AD810;
+}
+
+@media screen and (max-width: 767px) {
+  .calculator-widget-output {
+    width: 100%;
+  }
+
+  .calculator-widget__right {
+    padding: 1.5rem;
+  }
+}

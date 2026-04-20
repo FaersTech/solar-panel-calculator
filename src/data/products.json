@@ -1,0 +1,48 @@
+[
+  {
+    "name": "Transparent PV Glass",
+    "power": 100,
+    "image": "https://faers.tech/wp-content/uploads/2025/04/transparent-glass.jpg"
+  },
+  {
+    "name": "Textured PV Glass",
+    "power": 190,
+    "image": "https://faers.tech/wp-content/uploads/2025/05/textured-glass.webp"
+  },
+  {
+    "name": "Smart Solar Tiles",
+    "power": 190,
+    "image": "https://faers.tech/wp-content/uploads/2025/05/dtuhvurjqgEn3DK9QDCUh.png"
+  },
+  {
+    "name": "Bifacial Solar Panel (730W)",
+    "power": 730,
+    "area": 3.1,
+    "image": "https://faers.tech/wp-content/uploads/2025/03/MonoS-ilicon-PV-Module.webp"
+  },
+  {
+    "name": "Bifacial Solar Panel (735W)",
+    "power": 735,
+    "area": 3.1,
+    "image": "https://faers.tech/wp-content/uploads/2025/03/MonoS-ilicon-PV-Module.webp"
+  },
+  {
+    "name": "Bifacial Solar Panel (740W)",
+    "power": 740,
+    "area": 3.1,
+    "image": "https://faers.tech/wp-content/uploads/2025/03/MonoS-ilicon-PV-Module.webp"
+  },
+  {
+    "name": "Bifacial Solar Panel (745W)",
+    "power": 745,
+    "area": 3.1,
+    "image": "https://faers.tech/wp-content/uploads/2025/03/MonoS-ilicon-PV-Module.webp"
+  },
+    {
+    "name": "Bifacial Solar Panel (750W)",
+    "power": 750,
+    "area": 3.1,
+    "image": "https://faers.tech/wp-content/uploads/2025/03/MonoS-ilicon-PV-Module.webp"
+  }
+
+]

@@ -1,0 +1,590 @@
+[
+  {
+    "country": "Bermuda",
+    "cost": 0.458
+  },
+  {
+    "country": "Italy",
+    "cost": 0.457
+  },
+  {
+    "country": "Ireland",
+    "cost": 0.439
+  },
+  {
+    "country": "Cayman Islands",
+    "cost": 0.433
+  },
+  {
+    "country": "Liechtenstein",
+    "cost": 0.408
+  },
+  {
+    "country": "Switzerland",
+    "cost": 0.404
+  },
+  {
+    "country": "Denmark",
+    "cost": 0.384
+  },
+  {
+    "country": "Barbados",
+    "cost": 0.373
+  },
+  {
+    "country": "United Kingdom",
+    "cost": 0.368
+  },
+  {
+    "country": "Germany",
+    "cost": 0.365
+  },
+  {
+    "country": "Belgium",
+    "cost": 0.365
+  },
+  {
+    "country": "Austria",
+    "cost": 0.36
+  },
+  {
+    "country": "Czech Republic",
+    "cost": 0.359
+  },
+  {
+    "country": "Bahamas",
+    "cost": 0.346
+  },
+  {
+    "country": "Cape Verde",
+    "cost": 0.32
+  },
+  {
+    "country": "France",
+    "cost": 0.315
+  },
+  {
+    "country": "Cyprus",
+    "cost": 0.312
+  },
+  {
+    "country": "Guatemala",
+    "cost": 0.298
+  },
+  {
+    "country": "Jamaica",
+    "cost": 0.292
+  },
+  {
+    "country": "Estonia",
+    "cost": 0.291
+  },
+  {
+    "country": "Australia",
+    "cost": 0.273
+  },
+  {
+    "country": "Lithuania",
+    "cost": 0.267
+  },
+  {
+    "country": "Netherlands",
+    "cost": 0.266
+  },
+  {
+    "country": "Kenya",
+    "cost": 0.256
+  },
+  {
+    "country": "Latvia",
+    "cost": 0.256
+  },
+  {
+    "country": "Singapore",
+    "cost": 0.254
+  },
+  {
+    "country": "Sierra Leone",
+    "cost": 0.253
+  },
+  {
+    "country": "Uruguay",
+    "cost": 0.243
+  },
+  {
+    "country": "Slovenia",
+    "cost": 0.242
+  },
+  {
+    "country": "Poland",
+    "cost": 0.241
+  },
+  {
+    "country": "Portugal",
+    "cost": 0.234
+  },
+  {
+    "country": "Luxembourg",
+    "cost": 0.234
+  },
+  {
+    "country": "Honduras",
+    "cost": 0.231
+  },
+  {
+    "country": "Spain",
+    "cost": 0.226
+  },
+  {
+    "country": "Sweden",
+    "cost": 0.224
+  },
+  {
+    "country": "El Salvador",
+    "cost": 0.224
+  },
+  {
+    "country": "Mali",
+    "cost": 0.223
+  },
+  {
+    "country": "Greece",
+    "cost": 0.223
+  },
+  {
+    "country": "Japan",
+    "cost": 0.221
+  },
+  {
+    "country": "New Zealand",
+    "cost": 0.22
+  },
+  {
+    "country": "Belize",
+    "cost": 0.217
+  },
+  {
+    "country": "Slovakia",
+    "cost": 0.215
+  },
+  {
+    "country": "Aruba",
+    "cost": 0.212
+  },
+  {
+    "country": "Colombia",
+    "cost": 0.211
+  },
+  {
+    "country": "Burkina Faso",
+    "cost": 0.21
+  },
+  {
+    "country": "Gabon",
+    "cost": 0.21
+  },
+  {
+    "country": "Philippines",
+    "cost": 0.202
+  },
+  {
+    "country": "Togo",
+    "cost": 0.197
+  },
+  {
+    "country": "Rwanda",
+    "cost": 0.193
+  },
+  {
+    "country": "South Africa",
+    "cost": 0.191
+  },
+  {
+    "country": "Peru",
+    "cost": 0.187
+  },
+  {
+    "country": "Senegal",
+    "cost": 0.186
+  },
+  {
+    "country": "Finland",
+    "cost": 0.186
+  },
+  {
+    "country": "United States",
+    "cost": 0.184
+  },
+  {
+    "country": "Sri Lanka",
+    "cost": 0.181
+  },
+  {
+    "country": "Hong Kong",
+    "cost": 0.181
+  },
+  {
+    "country": "Panama",
+    "cost": 0.18
+  },
+  {
+    "country": "Romania",
+    "cost": 0.179
+  },
+  {
+    "country": "Nicaragua",
+    "cost": 0.176
+  },
+  {
+    "country": "Costa Rica",
+    "cost": 0.175
+  },
+  {
+    "country": "Chile",
+    "cost": 0.174
+  },
+  {
+    "country": "Uganda",
+    "cost": 0.173
+  },
+  {
+    "country": "Israel",
+    "cost": 0.173
+  },
+  {
+    "country": "Norway",
+    "cost": 0.172
+  },
+  {
+    "country": "Iceland",
+    "cost": 0.169
+  },
+  {
+    "country": "Croatia",
+    "cost": 0.167
+  },
+  {
+    "country": "Macau",
+    "cost": 0.156
+  },
+  {
+    "country": "Brazil",
+    "cost": 0.154
+  },
+  {
+    "country": "Cambodia",
+    "cost": 0.15
+  },
+  {
+    "country": "Namibia",
+    "cost": 0.15
+  },
+  {
+    "country": "Malta",
+    "cost": 0.149
+  },
+  {
+    "country": "Bulgaria",
+    "cost": 0.147
+  },
+  {
+    "country": "Moldova",
+    "cost": 0.138
+  },
+  {
+    "country": "Lebanon",
+    "cost": 0.137
+  },
+  {
+    "country": "Ivory Coast",
+    "cost": 0.136
+  },
+  {
+    "country": "Serbia",
+    "cost": 0.134
+  },
+  {
+    "country": "Mauritius",
+    "cost": 0.134
+  },
+  {
+    "country": "Thailand",
+    "cost": 0.133
+  },
+  {
+    "country": "South Korea",
+    "cost": 0.131
+  },
+  {
+    "country": "North Macedonia",
+    "cost": 0.131
+  },
+  {
+    "country": "Albania",
+    "cost": 0.129
+  },
+  {
+    "country": "Madagascar",
+    "cost": 0.128
+  },
+  {
+    "country": "Mozambique",
+    "cost": 0.127
+  },
+  {
+    "country": "Canada",
+    "cost": 0.126
+  },
+  {
+    "country": "Eswatini",
+    "cost": 0.123
+  },
+  {
+    "country": "Morocco",
+    "cost": 0.121
+  },
+  {
+    "country": "Dominican Republic",
+    "cost": 0.113
+  },
+  {
+    "country": "Armenia",
+    "cost": 0.112
+  },
+  {
+    "country": "Hungary",
+    "cost": 0.109
+  },
+  {
+    "country": "Ghana",
+    "cost": 0.108
+  },
+  {
+    "country": "Lesotho",
+    "cost": 0.107
+  },
+  {
+    "country": "Mexico",
+    "cost": 0.1
+  },
+  {
+    "country": "Bosnia and Herzegovina",
+    "cost": 0.1
+  },
+  {
+    "country": "Ecuador",
+    "cost": 0.097
+  },
+  {
+    "country": "Botswana",
+    "cost": 0.097
+  },
+  {
+    "country": "Maldives",
+    "cost": 0.097
+  },
+  {
+    "country": "Indonesia",
+    "cost": 0.095
+  },
+  {
+    "country": "Taiwan",
+    "cost": 0.092
+  },
+  {
+    "country": "Jordan",
+    "cost": 0.09
+  },
+  {
+    "country": "Cameroon",
+    "cost": 0.085
+  },
+  {
+    "country": "Tanzania",
+    "cost": 0.084
+  },
+  {
+    "country": "United Arab Emirates",
+    "cost": 0.08
+  },
+  {
+    "country": "China",
+    "cost": 0.078
+  },
+  {
+    "country": "India",
+    "cost": 0.077
+  },
+  {
+    "country": "Vietnam",
+    "cost": 0.076
+  },
+  {
+    "country": "Belarus",
+    "cost": 0.075
+  },
+  {
+    "country": "Pakistan",
+    "cost": 0.07
+  },
+  {
+    "country": "Tunisia",
+    "cost": 0.069
+  },
+  {
+    "country": "Suriname",
+    "cost": 0.066
+  },
+  {
+    "country": "Malawi",
+    "cost": 0.065
+  },
+  {
+    "country": "Ukraine",
+    "cost": 0.064
+  },
+  {
+    "country": "Georgia",
+    "cost": 0.062
+  },
+  {
+    "country": "Russia",
+    "cost": 0.058
+  },
+  {
+    "country": "DR Congo",
+    "cost": 0.058
+  },
+  {
+    "country": "Afghanistan",
+    "cost": 0.055
+  },
+  {
+    "country": "Bangladesh",
+    "cost": 0.054
+  },
+  {
+    "country": "Malaysia",
+    "cost": 0.054
+  },
+  {
+    "country": "Saudi Arabia",
+    "cost": 0.053
+  },
+  {
+    "country": "Paraguay",
+    "cost": 0.052
+  },
+  {
+    "country": "Trinidad and Tobago",
+    "cost": 0.052
+  },
+  {
+    "country": "Kazakhstan",
+    "cost": 0.05
+  },
+  {
+    "country": "Turkey",
+    "cost": 0.048
+  },
+  {
+    "country": "Bahrain",
+    "cost": 0.048
+  },
+  {
+    "country": "Azerbaijan",
+    "cost": 0.047
+  },
+  {
+    "country": "Venezuela",
+    "cost": 0.046
+  },
+  {
+    "country": "Nepal",
+    "cost": 0.043
+  },
+  {
+    "country": "Algeria",
+    "cost": 0.04
+  },
+  {
+    "country": "Qatar",
+    "cost": 0.032
+  },
+  {
+    "country": "Kuwait",
+    "cost": 0.029
+  },
+  {
+    "country": "Laos",
+    "cost": 0.027
+  },
+  {
+    "country": "Oman",
+    "cost": 0.026
+  },
+  {
+    "country": "Uzbekistan",
+    "cost": 0.023
+  },
+  {
+    "country": "Zambia",
+    "cost": 0.021
+  },
+  {
+    "country": "Argentina",
+    "cost": 0.02
+  },
+  {
+    "country": "Egypt",
+    "cost": 0.019
+  },
+  {
+    "country": "Iraq",
+    "cost": 0.015
+  },
+  {
+    "country": "Bhutan",
+    "cost": 0.015
+  },
+  {
+    "country": "Nigeria",
+    "cost": 0.014
+  },
+  {
+    "country": "Angola",
+    "cost": 0.013
+  },
+  {
+    "country": "Kyrgyzstan",
+    "cost": 0.013
+  },
+  {
+    "country": "Libya",
+    "cost": 0.008
+  },
+  {
+    "country": "Sudan",
+    "cost": 0.006
+  },
+  {
+    "country": "Syria",
+    "cost": 0.006
+  },
+  {
+    "country": "Cuba",
+    "cost": 0.006
+  },
+  {
+    "country": "Ethiopia",
+    "cost": 0.003
+  },
+  {
+    "country": "Iran",
+    "cost": 0.002
+  },
+  {
+    "country": "Zimbabwe",
+    "cost": 0.015
+  }
+]
